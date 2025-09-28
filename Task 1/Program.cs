@@ -78,6 +78,7 @@ namespace Task1
             root.Add(CreateElement(typeof(eFavouriteFood)));
             AnimalList2.Add(root);
             Console.WriteLine(AnimalList2);
+
         }
     }
 }
